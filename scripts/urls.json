@@ -1,0 +1,212 @@
+[
+  {
+    "slug": "ribbon-mixer",
+    "category": "Powder Mixers",
+    "title": "Ribbon Mixer",
+    "url": "https://www.permixmixers.com/powder-mixers/permix-ribbon-mixer/"
+  },
+  {
+    "slug": "paddle-mixer",
+    "category": "Powder Mixers",
+    "title": "Paddle Mixer",
+    "url": "https://www.permixmixers.com/powder-mixers/permix-paddle-mixer/"
+  },
+  {
+    "slug": "plow-mixer",
+    "category": "Powder Mixers",
+    "title": "Plow Mixer",
+    "url": "https://www.permixmixers.com/powder-mixers/permix-plow-mixer/"
+  },
+  {
+    "slug": "vacuum-mixer-dryer",
+    "category": "Powder Mixers",
+    "title": "Vacuum Mixer & Dryer",
+    "url": "https://www.permixmixers.com/powder-mixers/permix-vacuum-mixer-dryer/"
+  },
+  {
+    "slug": "fluidized-zone-mixer",
+    "category": "Powder Mixers",
+    "title": "Fluidized Zone Mixer",
+    "url": "https://www.permixmixers.com/powder-mixers/permix-fluidized-zone-mixer/"
+  },
+  {
+    "slug": "high-speed-granulator-mixer",
+    "category": "Powder Mixers",
+    "title": "High Speed Granulator Mixer",
+    "url": "https://www.permixmixers.com/powder-mixers/permix-high-speed-granulator-mixer/"
+  },
+  {
+    "slug": "conical-mixer",
+    "category": "Powder Mixers",
+    "title": "Conical Mixer",
+    "url": "https://www.permixmixers.com/powder-mixers/permix-conical-mixer/"
+  },
+  {
+    "slug": "v-blender",
+    "category": "Powder Mixers",
+    "title": "V-Blender",
+    "url": "https://www.permixmixers.com/powder-mixers/permix-v-blender/"
+  },
+  {
+    "slug": "double-cone-mixer",
+    "category": "Powder Mixers",
+    "title": "Double Cone Mixer",
+    "url": "https://www.permixmixers.com/powder-mixers/permix-double-cone-mixer/"
+  },
+  {
+    "slug": "3d-mixer",
+    "category": "Powder Mixers",
+    "title": "3D Mixer",
+    "url": "https://www.permixmixers.com/powder-mixers/permix-3d-mixer/"
+  },
+  {
+    "slug": "drum-mixer",
+    "category": "Powder Mixers",
+    "title": "Drum Mixer",
+    "url": "https://www.permixmixers.com/powder-mixers/permix-drum-mixer/"
+  },
+  {
+    "slug": "vertical-paddle-mixer",
+    "category": "Powder Mixers",
+    "title": "Vertical Paddle Mixer",
+    "url": "https://www.permixmixers.com/powder-mixers/permix-vertical-paddle-mixer/"
+  },
+  {
+    "slug": "vacuum-deaerator",
+    "category": "Liquid Mixers",
+    "title": "Vacuum Deaerator",
+    "url": "https://www.permixmixers.com/liquid-mixers/permix-vacuum-deaerator/"
+  },
+  {
+    "slug": "homogenizer",
+    "category": "Liquid Mixers",
+    "title": "Homogenizer",
+    "url": "https://www.permixmixers.com/liquid-mixers/permix-homogenizer/"
+  },
+  {
+    "slug": "high-pressure-homogenizers",
+    "category": "Liquid Mixers",
+    "title": "High Pressure Homogenizers",
+    "url": "https://www.permixmixers.com/liquid-mixers/permix-high-pressure-homogenizers/"
+  },
+  {
+    "slug": "emulsifier",
+    "category": "Liquid Mixers",
+    "title": "Emulsifier",
+    "url": "https://www.permixmixers.com/liquid-mixers/permix-emulsifier/"
+  },
+  {
+    "slug": "magnetic-mixer",
+    "category": "Liquid Mixers",
+    "title": "Magnetic Mixer",
+    "url": "https://www.permixmixers.com/liquid-mixers/permix-magnetic-mixer/"
+  },
+  {
+    "slug": "powder-induction-mixer",
+    "category": "Liquid Mixers",
+    "title": "Powder Induction Mixer",
+    "url": "https://www.permixmixers.com/liquid-mixers/permix-powder-induction-mixer/"
+  },
+  {
+    "slug": "shear-pump",
+    "category": "Liquid Mixers",
+    "title": "Shear Pump",
+    "url": "https://www.permixmixers.com/liquid-mixers/permix-shear-pump/"
+  },
+  {
+    "slug": "tanks-kettles-vessels-reactors",
+    "category": "Liquid Mixers",
+    "title": "Tanks, Kettles, Vessels & Reactors",
+    "url": "https://www.permixmixers.com/liquid-mixers/tanks-kettles-vessels-reactors/"
+  },
+  {
+    "slug": "double-planetary-mixer",
+    "category": "Paste Mixers",
+    "title": "Double Planetary Mixer",
+    "url": "https://www.permixmixers.com/paste-mixers/permix-double-planetary-mixer/"
+  },
+  {
+    "slug": "high-speed-dispersion-mixer",
+    "category": "Paste Mixers",
+    "title": "High Speed Dispersion Mixer",
+    "url": "https://www.permixmixers.com/paste-mixers/permix-high-speed-dispersion-mixer/"
+  },
+  {
+    "slug": "multi-shaft-mixer",
+    "category": "Paste Mixers",
+    "title": "Multi-Shaft Mixer",
+    "url": "https://www.permixmixers.com/paste-mixers/permix-multi-shaft-mixer/"
+  },
+  {
+    "slug": "sigma-mixer",
+    "category": "Paste Mixers",
+    "title": "Sigma Mixer",
+    "url": "https://www.permixmixers.com/paste-mixers/permix-sigma-mixer/"
+  },
+  {
+    "slug": "vacuum-mixer",
+    "category": "Paste Mixers",
+    "title": "Vacuum Mixer",
+    "url": "https://www.permixmixers.com/paste-mixers/permix-vacuum-mixer/"
+  },
+  {
+    "slug": "impact-pulverizers",
+    "category": "Mills",
+    "title": "Impact Pulverizers",
+    "url": "https://www.permixmixers.com/mills/impact-pulverizers/"
+  },
+  {
+    "slug": "air-classifiers",
+    "category": "Mills",
+    "title": "Air Classifiers",
+    "url": "https://www.permixmixers.com/mills/air-classifiers/"
+  },
+  {
+    "slug": "hammer-mills",
+    "category": "Mills",
+    "title": "Hammer Mills",
+    "url": "https://www.permixmixers.com/mills/hammer-mills/"
+  },
+  {
+    "slug": "micro-pulverizers",
+    "category": "Mills",
+    "title": "Micro Pulverizers",
+    "url": "https://www.permixmixers.com/mills/micro-pulverizers/"
+  },
+  {
+    "slug": "jet-mills",
+    "category": "Mills",
+    "title": "Jet Mills",
+    "url": "https://www.permixmixers.com/mills/jet-mills/"
+  },
+  {
+    "slug": "crushers-de-lumpers",
+    "category": "Mills",
+    "title": "Crushers & De-Lumpers",
+    "url": "https://www.permixmixers.com/mills/crushers-de-lumpers/"
+  },
+  {
+    "slug": "pin-mills",
+    "category": "Mills",
+    "title": "Pin Mills",
+    "url": "https://www.permixmixers.com/mills/pin-mills/"
+  },
+  {
+    "slug": "food-solutions",
+    "category": "Solutions",
+    "title": "Food Solutions",
+    "url": "https://www.permixmixers.com/permix-food-solutions/"
+  },
+  {
+    "slug": "chemical-solutions",
+    "category": "Solutions",
+    "title": "Chemical Solutions",
+    "url": "https://www.permixmixers.com/permix-chemical-solutions/"
+  },
+  {
+    "slug": "pharmaceutical-nutraceutical-solutions",
+    "category": "Solutions",
+    "title": "Pharmaceutical & Nutraceutical Solutions",
+    "url": "https://www.permixmixers.com/permix-pharmaceutical-nutraceutical-solutions/"
+  }
+]
