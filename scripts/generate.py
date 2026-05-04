@@ -182,7 +182,7 @@ def main():
         with open(out_file, "w", encoding="utf-8") as f:
             f.write(tsx)
 
-        print(f"  ✓ {component_name}.tsx")
+        print(f"  OK {component_name}.tsx")
         success += 1
 
     print(f"\nDone: {success} TSX files written to output/src/pages/")

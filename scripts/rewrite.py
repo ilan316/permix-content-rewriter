@@ -5,9 +5,13 @@ Output: data/rewritten/<slug>.json
 """
 
 import json
+import os
 import time
 from pathlib import Path
+from dotenv import load_dotenv
 import anthropic
+
+load_dotenv(Path(__file__).parent.parent / ".env")
 
 BASE_DIR = Path(__file__).parent.parent
 SCRAPED_DIR = BASE_DIR / "data" / "scraped"
@@ -72,14 +76,14 @@ def rewrite_page(scraped_data: dict) -> dict:
     source_json = json.dumps(scraped_data, indent=2, ensure_ascii=False)
 
     # Truncate if too long (keep within token limits)
-    if len(source_json) > 15000:
-        source_json = source_json[:15000] + "\n... [truncated]"
+    if len(source_json) > 12000:
+        source_json = source_json[:12000] + "\n... [truncated]"
 
     prompt = REWRITE_PROMPT.format(source_json=source_json)
 
     message = client.messages.create(
         model=MODEL,
-        max_tokens=4096,
+        max_tokens=8000,
         system=SYSTEM_PROMPT,
         messages=[
             {
